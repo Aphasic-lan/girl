@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录页面</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .login-box {
+            width: 100%;
+            max-width: 400px;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 40px;
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        .login-box h2 {
+            text-align: center;
+            color: #fff;
+            margin-bottom: 30px;
+            font-size: 26px;
+            letter-spacing: 1px;
+        }
+
+        .input-item {
+            margin-bottom: 20px;
+        }
+
+        .input-item input {
+            width: 100%;
+            padding: 14px 16px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 8px;
+            color: #fff;
+            font-size: 15px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .input-item input:focus {
+            border-color: #4fc3f7;
+            box-shadow: 0 0 8px #4fc3f7;
+        }
+
+        .input-item input::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 14px;
+            background: #4fc3f7;
+            color: #111;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 10px;
+        }
+
+        .login-btn:hover {
+            background: #29b6f6;
+        }
+
+        .tip {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+            margin-top: 15px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="login-box">
+        <h2>账号登录</h2>
+        <div class="input-item">
+            <input type="text" id="username" placeholder="请输入账号">
+        </div>
+        <div class="input-item">
+            <input type="password" id="password" placeholder="请输入密码">
+        </div>
+        <button class="login-btn" id="loginBtn">登 录</button>
+    </div>
+
+    <script>
+        const loginBtn = document.getElementById('loginBtn');
+
+        loginBtn.onclick = function () {
+            let user = document.getElementById('username').value.trim();
+            let pwd = document.getElementById('password').value.trim();
+
+            if (user === '王梓淇' && pwd === '070912') {
+                alert('登录成功！');
+                window.location.href = 'Tree-girl.html';
+            } else {
+                alert('账号或密码错误！');
+            }
+        }
+    </script>
+</body>
+
+</html>
